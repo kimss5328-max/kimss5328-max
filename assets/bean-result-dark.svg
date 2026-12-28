@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 200" role="img" aria-label="응답 시간 새 사진 24ms, 같은 사진 재요청 2ms. 테스트 정확도 89.8%" font-family="-apple-system,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif">
+<rect width="880" height="200" rx="14" fill="#111c15"/>
+<text x="28" y="42" font-size="18" font-weight="400" fill="#a7baa9" text-anchor="start">응답 시간 (동기 API, 중앙값)</text>
+<text x="28" y="88" font-size="20" font-weight="700" fill="#eef6ef" text-anchor="start">새 사진</text>
+<rect x="150" y="68" width="300" height="28" rx="4" fill="#486050"/>
+<text x="462" y="89" font-size="20" font-weight="700" fill="#eef6ef" text-anchor="start">24ms</text>
+<text x="28" y="138" font-size="18" font-weight="700" fill="#eef6ef" text-anchor="start">재요청 (캐시)</text>
+<rect x="150" y="118" width="28" height="28" rx="4" fill="#6fcf83"/>
+<text x="190" y="139" font-size="20" font-weight="700" fill="#eef6ef" text-anchor="start">2ms</text>
+<path d="M570 28V172" stroke="#486050" stroke-width="1.5"/>
+<text x="606" y="42" font-size="18" font-weight="400" fill="#a7baa9" text-anchor="start">테스트 정확도</text>
+<text x="606" y="112" font-size="56" font-weight="800" fill="#6fcf83" text-anchor="start">89.8%</text>
+<text x="606" y="148" font-size="18" font-weight="400" fill="#eef6ef" text-anchor="start">128장 중 115장 정답</text>
+</svg>
