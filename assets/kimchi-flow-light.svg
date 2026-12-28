@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 270" role="img" aria-label="검사 요청이 Django, Redis와 Celery, YOLO 추론을 거쳐 PostgreSQL에 저장되고 Bronze, Silver, Mart로 이어지는 구조" font-family="-apple-system,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif">
+<rect width="880" height="270" rx="14" fill="#f3f7f1"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4c5f51"/></marker></defs>
+<rect x="28" y="28" width="172" height="70" rx="8" fill="#2c7a3f" stroke="#2c7a3f" stroke-width="1.5"/>
+<text x="114" y="59" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Django</text>
+<text x="114" y="83" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">검사 접수 · 202 응답</text>
+<rect x="245" y="28" width="172" height="70" rx="8" fill="#2c7a3f" stroke="#2c7a3f" stroke-width="1.5"/>
+<text x="331" y="59" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Celery · Redis</text>
+<text x="331" y="83" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">비동기 작업</text>
+<rect x="462" y="28" width="172" height="70" rx="8" fill="#ffffff" stroke="#a9bfab" stroke-width="1.5"/>
+<text x="548" y="59" font-size="20" font-weight="700" fill="#17251b" text-anchor="middle">FastAPI</text>
+<text x="548" y="83" font-size="15" font-weight="400" fill="#4c5f51" text-anchor="middle">YOLO 추론</text>
+<rect x="679" y="28" width="172" height="70" rx="8" fill="#2c7a3f" stroke="#2c7a3f" stroke-width="1.5"/>
+<text x="765" y="59" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">PostgreSQL</text>
+<text x="765" y="83" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">검사 결과 저장</text>
+<path d="M202 63H242" fill="none" stroke="#4c5f51" stroke-width="2" marker-end="url(#a)"/>
+<path d="M419 63H459" fill="none" stroke="#4c5f51" stroke-width="2" marker-end="url(#a)"/>
+<path d="M636 63H676" fill="none" stroke="#4c5f51" stroke-width="2" marker-end="url(#a)"/>
+<rect x="679" y="136" width="172" height="70" rx="8" fill="#2c7a3f" stroke="#2c7a3f" stroke-width="1.5"/>
+<text x="765" y="167" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Bronze</text>
+<text x="765" y="191" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">원본 내보내기</text>
+<rect x="462" y="136" width="172" height="70" rx="8" fill="#2c7a3f" stroke="#2c7a3f" stroke-width="1.5"/>
+<text x="548" y="167" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">Silver</text>
+<text x="548" y="191" font-size="15" font-weight="400" fill="#ffffff" text-anchor="middle">정제 · 검증</text>
+<rect x="245" y="136" width="172" height="70" rx="8" fill="#ffffff" stroke="#a9bfab" stroke-width="1.5"/>
+<text x="331" y="167" font-size="20" font-weight="700" fill="#17251b" text-anchor="middle">Mart</text>
+<text x="331" y="191" font-size="15" font-weight="400" fill="#4c5f51" text-anchor="middle">통계 집계</text>
+<path d="M765 100V133" fill="none" stroke="#4c5f51" stroke-width="2" marker-end="url(#a)"/>
+<path d="M677 171H637" fill="none" stroke="#4c5f51" stroke-width="2" marker-end="url(#a)"/>
+<path d="M460 171H420" fill="none" stroke="#4c5f51" stroke-width="2" marker-end="url(#a)"/>
+<rect x="28" y="233" width="16" height="16" rx="4" fill="#2c7a3f"/>
+<text x="52" y="247" font-size="16" font-weight="400" fill="#4c5f51" text-anchor="start">주로 맡은 구간</text>
+</svg>
